@@ -84,7 +84,7 @@
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MdSaifAli063&theme=react-dark"/>
+<img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=MdSaifAli063&theme=radical&radius=10" alt="MdSaifAli063's Activity Graph" />
 </p>
  
 <div align="center">
